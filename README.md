@@ -4,7 +4,7 @@ Aplikacja na Windows do nauki z quizów, w stylu Testownika. Działa w całości
 
 ## Instalacja
 
-1. Pobierz **Bazownik-Setup-3.8.2.exe** z zakładki **[Releases](../../releases/latest)**. Jest tam też wersja przenośna bez instalacji (*Bazownik-Portable*).
+1. Pobierz **Bazownik-Setup-3.9.0.exe** z zakładki **[Releases](../../releases/latest)**. Jest tam też wersja przenośna bez instalacji (*Bazownik-Portable*).
 2. Uruchom pobrany plik. Windows może pokazać okno „System Windows ochronił komputer”, bo instalator nie ma płatnego podpisu cyfrowego. Kliknij **Więcej informacji → Uruchom mimo to**.
 3. Przejdź przez instalator. Na pulpicie i w menu Start pojawi się skrót **Bazownik**.
 
@@ -22,6 +22,7 @@ Aplikacja na Windows do nauki z quizów, w stylu Testownika. Działa w całości
 - Zdjęcia wklejasz przez **Ctrl+V**, a **Ctrl+Shift+V** wkleja listę linii jako osobne odpowiedzi (bez „a)”, „●” i podobnych).
 - Wzory w wyjaśnieniach, np. `$A \setminus B$`.
 - Oznaczenia pytań: gwiazdka („brak w wykładach”), zakładka („niezgodność baz / LLM”) i „do powtórzenia”. Z każdego oznaczenia możesz zrobić osobną sesję nauki.
+- Własne zakładki: nadajesz im nazwę, wybierasz jedną z 20 ikon i przypisujesz je pytaniom z listy rozwijanej. Z każdej zakładki też zrobisz osobną sesję.
 
 **Nauka**
 - Powtórki do skutku z ustawianą liczbą powtórzeń i limitem.
