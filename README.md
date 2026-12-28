@@ -1,10 +1,10 @@
 # Bazownik
 
-Aplikacja na Windows do nauki z quizów, w stylu Testownika. Działa w całości offline i otwiera pliki JSON Testownika.
+Aplikacja na Windows do nauki z quizów, w stylu Testownika. Działa offline, otwiera pliki JSON Testownika i może synchronizować dane między urządzeniami przez Twoje prywatne repo na GitHubie.
 
 ## Instalacja
 
-1. Pobierz **Bazownik-Setup-3.9.0.exe** z zakładki **[Releases](../../releases/latest)**. Jest tam też wersja przenośna bez instalacji (*Bazownik-Portable*).
+1. Pobierz **Bazownik-Setup-4.0.0.exe** z zakładki **[Releases](../../releases/latest)**. Jest tam też wersja przenośna bez instalacji (*Bazownik-Portable*).
 2. Uruchom pobrany plik. Windows może pokazać okno „System Windows ochronił komputer”, bo instalator nie ma płatnego podpisu cyfrowego. Kliknij **Więcej informacji → Uruchom mimo to**.
 3. Przejdź przez instalator. Na pulpicie i w menu Start pojawi się skrót **Bazownik**.
 
@@ -34,10 +34,12 @@ Aplikacja na Windows do nauki z quizów, w stylu Testownika. Działa w całości
 - Zaznaczanie błędów w odpowiedziach otwartych.
 - Skróty klawiszowe, m.in. **1–9** wybór, **Enter** sprawdź / dalej, **G** / **Z** / **R** oznaczenia, **E** edycja, **K** kopiuj.
 
-**Synchronizacja między komputerami (OneDrive)**
-- Profil z postępem, serią dni i statystykami zapisujesz w wybranym folderze OneDrive.
-- Każdą bazę zapisujesz osobno, w wybranym miejscu w OneDrive. Na drugim komputerze dodajesz te same pliki.
-- Przy starcie i zamykaniu pasek postępu pokazuje rzeczywisty stan synchronizacji plików. Aplikacja zamyka się dopiero po wysłaniu zmian.
+**Synchronizacja między urządzeniami (GitHub)**
+- Bazy, postęp, seria dni, statystyki i zakładki zapisują się w Twoim prywatnym repo. Poradnik krok po kroku jest w aplikacji, w oknie **Synchronizacja**.
+- Zmiany z kilku urządzeń są scalane, a nie nadpisywane.
+- Bez internetu uczysz się normalnie, a zmiany wysyłają się później.
+- Token jest zapisywany na komputerze w postaci zaszyfrowanej, a z publicznym repo aplikacja się nie połączy.
+- Zapasowo, gdy GitHub nie jest podłączony, dostępna jest synchronizacja przez OneDrive.
 
 **Wygląd i statystyki**
 - Wykresy czasu nauki, skuteczności i opanowania quizów.
