@@ -4,7 +4,7 @@ Aplikacja na Windows do nauki z quizów, w stylu Testownika. Działa offline, ot
 
 ## Instalacja
 
-1. Pobierz **Bazownik-Setup-4.0.0.exe** z zakładki **[Releases](../../releases/latest)**. Jest tam też wersja przenośna bez instalacji (*Bazownik-Portable*).
+1. Pobierz **Bazownik-Setup-4.1.0.exe** z zakładki **[Releases](../../releases/latest)**. Jest tam też wersja przenośna bez instalacji (*Bazownik-Portable*), ale otwiera się wolniej, bo przy każdym starcie się rozpakowuje.
 2. Uruchom pobrany plik. Windows może pokazać okno „System Windows ochronił komputer”, bo instalator nie ma płatnego podpisu cyfrowego. Kliknij **Więcej informacji → Uruchom mimo to**.
 3. Przejdź przez instalator. Na pulpicie i w menu Start pojawi się skrót **Bazownik**.
 
@@ -28,8 +28,8 @@ Aplikacja na Windows do nauki z quizów, w stylu Testownika. Działa offline, ot
 - Powtórki do skutku z ustawianą liczbą powtórzeń i limitem.
 - Wznawianie przerwanej sesji, pasek opanowania i seria dni nauki.
 - Tryb egzaminu z limitem czasu i oceną.
-- Tryb przeglądania z zaznaczonymi poprawnymi odpowiedziami.
-- Podgląd poprzednich pytań (**←**) z kopiowaniem i edycją.
+- Tryb przeglądania z zaznaczonymi poprawnymi odpowiedziami i listą pytań z każdej zakładki.
+- Podgląd poprzednich pytań (**←**) z oznaczaniem zakładkami, kopiowaniem i edycją.
 - Przycisk **„Miałem rację”** po pomyłce.
 - Zaznaczanie błędów w odpowiedziach otwartych.
 - Skróty klawiszowe, m.in. **1–9** wybór, **Enter** sprawdź / dalej, **G** / **Z** / **R** oznaczenia, **E** edycja, **K** kopiuj.
