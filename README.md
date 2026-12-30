@@ -4,7 +4,7 @@ Aplikacja na Windows do nauki z quizów, w stylu Testownika. Działa offline, ot
 
 ## Instalacja
 
-1. Pobierz **Bazownik-Setup-4.2.0.exe** z zakładki **[Releases](../../releases/latest)**. Jest tam też wersja przenośna bez instalacji (*Bazownik-Portable*), ale otwiera się wolniej, bo przy każdym starcie się rozpakowuje.
+1. Pobierz **Bazownik-Setup-4.3.0.exe** z zakładki **[Releases](../../releases/latest)**. Jest tam też wersja przenośna bez instalacji (*Bazownik-Portable*), ale otwiera się wolniej, bo przy każdym starcie się rozpakowuje.
 2. Uruchom pobrany plik. Windows może pokazać okno „System Windows ochronił komputer”, bo instalator nie ma płatnego podpisu cyfrowego. Kliknij **Więcej informacji → Uruchom mimo to**.
 3. Przejdź przez instalator. Na pulpicie i w menu Start pojawi się skrót **Bazownik**.
 
@@ -36,8 +36,9 @@ Aplikacja na Windows do nauki z quizów, w stylu Testownika. Działa offline, ot
 - Skróty klawiszowe, m.in. **1–9** wybór, **Enter** sprawdź / dalej, **G** / **Z** / **R** oznaczenia, **E** edycja, **K** kopiuj.
 
 **Synchronizacja między urządzeniami (GitHub)**
-- Bazy, postęp, seria dni, statystyki i zakładki zapisują się w Twoim prywatnym repo. Poradnik krok po kroku jest w aplikacji, w oknie **Synchronizacja**.
+- Bazy, foldery, archiwum, postęp, seria dni, statystyki i zakładki zapisują się w Twoim prywatnym repo. Poradnik krok po kroku jest w aplikacji, w oknie **Synchronizacja**.
 - Zmiany z kilku urządzeń są scalane, a nie nadpisywane.
+- Bazę usuniesz na wszystkich urządzeniach albo tylko na jednym, a potem możesz ją przywrócić.
 - Bez internetu uczysz się normalnie, a zmiany wysyłają się później.
 - Token jest zapisywany na komputerze w postaci zaszyfrowanej, a z publicznym repo aplikacja się nie połączy.
 - Zapasowo, gdy GitHub nie jest podłączony, dostępna jest synchronizacja przez OneDrive.
